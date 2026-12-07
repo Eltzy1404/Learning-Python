@@ -59,16 +59,16 @@
 
 # perkenalan("Elang", 15)
 
-def hitung_nilai(nama, nilai):
-    print("Nama:", nama)
-    print("Nilai:", nilai)
+# def hitung_nilai(nama, nilai):
+#     print("Nama:", nama)
+#     print("Nilai:", nilai)
 
-    if nilai >= 75:
-        return "Lulus"
-    else:
-        return "Tidak Lulus"
+#     if nilai >= 75:
+#         return "Lulus"
+#     else:
+#         return "Tidak Lulus"
 
 
-status = hitung_nilai("Elang", 90)
+# status = hitung_nilai("Elang", 90)
 
-print("status:", status)
+# print("status:", status)
