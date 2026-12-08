@@ -115,3 +115,20 @@
 # with open("data.txt", "r") as file:
 #     data = file.read()
 #     print(data)
+
+# # Learning JSON in Python
+
+# import json
+
+# siswa = {
+#     "nama": "Elang",
+#     "umur": 15,
+#     "nilai": 95
+# }
+
+# with open("siswa.json", "w") as file:
+#     json.dump(siswa, file, indent=4)
+
+# with open("siswa.json", "r") as file:
+#     data = json.load(file)
+#     print(data["nama"])
