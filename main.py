@@ -72,3 +72,46 @@
 # status = hitung_nilai("Elang", 90)
 
 # print("status:", status)
+
+# # Learning Dictionaries
+
+# siswa = {
+#     "Nama" : "Elang",
+#     "Kelas" : "X RPL A",
+#     "Umur" : "15",
+#     "Hobi" : "Coding"
+# }
+
+# siswa["kelas"] = "9"
+
+# print(siswa)
+
+# print(siswa.get("alamat", "Belum tersedia"))
+
+# siswa = {
+#     "nama": "Elang",
+#     "umur": 15,
+#     "kelas": "9",
+#     "nilai": 90
+# }
+
+# siswa["nilai"] = "95"
+
+# print("Nama:", siswa["nama"])
+
+# for key, value in siswa.items():
+#     print(key, ":", value)
+
+# siswa["status"] = "lulus"
+
+# print(siswa)
+
+# #Learning File Handling
+
+# with open("data.txt", "w") as file:
+#     file.write("Nama: Elang\n")
+#     file.write("Umur: 15")
+
+# with open("data.txt", "r") as file:
+#     data = file.read()
+#     print(data)
